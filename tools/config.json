@@ -1,0 +1,33 @@
+{
+ "n": 5118,
+ "name": "Simulation Games Guide",
+ "function": "Interactive simulation games guide with educational guidance, myths and truths and FAQs",
+ "palette": "#50fa7b",
+ "layout": "cabinet",
+ "port": 51180,
+ "defaults": [
+  18.0,
+  4.5,
+  1.0,
+  9.0
+ ],
+ "result": [
+  13.5,
+  1.5,
+  13.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (simulations)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 96 V56 h18 v40 M48 96 V36 h18 v60 M72 96 V66 h18 v30 M16 96 h88\" fill=\"none\" stroke=\"#50fa7b\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"88\" cy=\"30\" r=\"10\" fill=\"none\" stroke=\"#50fa7b\" stroke-width=\"5\"/></svg>"
+}
